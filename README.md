@@ -1,18 +1,49 @@
-# GitHub Repository Bootstrap
+# KidsLinguaForge
 
-[GitHub Repository Bootstrap — repository template for AI agent pending-work recovery](https://mojtaba-arvin.github.io/github-repository-bootstrap/)
+Voice-first English play companion for children, using age-appropriate game missions, characters, interactive vocabulary practice, and parent-visible learning activity with child-safety controls.
 
-**A GitHub-native foundation for repository standards and agent work recovery—without surrendering repository ownership to an external control plane.**
+Children learning English may benefit from repeated, engaging opportunities to listen, speak, and practice vocabulary. Traditional exercises can feel repetitive, while voice-based activities need to remain age-appropriate, safe, and understandable to parents.
 
-A conventional repository template solves the first day of a project. Bootstrap addresses two harder lifecycle problems: safely evolving shared engineering standards, and giving AI agents durable, recoverable work state without introducing an external state service or transferring repository ownership.
+KidsLinguaForge is an exploratory product concept for child-friendly English speaking and listening practice through play missions and characters, with parent-visible learning activity and child-safety controls.
 
-This repository is both the maintained implementation and the canonical GitHub template source. It supports three deliberate workflows:
+## Product capabilities to explore
 
-- **Initialize** new repositories from a reusable engineering baseline.
-- **Adopt** existing repositories through read-only assessment and a reviewable pull request, without recreating the project.
-- **Update** shared, explicitly managed files from an immutable Bootstrap revision through a deterministic plan and destination pull request.
+- **Game missions and characters:** organize English practice into age-appropriate play activities.
+- **Voice-based practice:** support child-friendly listening and speaking activities.
+- **Interactive vocabulary:** introduce and practice vocabulary through contextual activities.
+- **Age-appropriate content:** align missions, language, and feedback with the intended learner age group.
+- **Parent-visible learning activity:** help parents understand practice activity and learning progress.
+- **Child-safety controls:** define boundaries and controls for voice interaction, content, and child data.
 
-The design is ownership-aware: shared files can evolve, while project-owned files, owner-managed settings, and independently managed components remain outside the updater's write authority.
+These are product discovery areas, not claims that child-safety controls are implemented or that speaking improvement, vocabulary retention, or educational efficacy has been validated.
+
+## Product boundaries still to validate
+
+The concept focuses on English speaking/listening practice through play. It is not a general-purpose child companion, broad early-literacy platform, or unsupervised open-ended chat product.
+
+The intended age groups, parent roles, voice interaction boundaries, child-data permissions, and parent controls remain open for validation. A child-facing experience must use age-appropriate content and clear safety boundaries, with parent visibility and appropriate consent.
+
+Voice recordings, transcripts, and learning activity may contain sensitive information about children. Collection, use, access, retention, and deletion require careful validation with parents and relevant specialists.
+
+## Product documentation
+
+- [Product overview](docs/product/overview.md)
+- [Product scope and boundaries](docs/product/scope.md)
+- [Competitive landscape](docs/product/competitive-landscape.md)
+- [Naming status](docs/product/naming.md)
+- [Discovery questions](docs/product/discovery-questions.md)
+- [Documentation index](docs/product/README.md)
+- [Project positioning](docs/project-positioning.md)
+
+## Repository guidance
+
+This repository's engineering and contribution requirements remain in force. See [AGENTS.md](AGENTS.md), [repository governance](docs/repository-governance.md), [branch naming policy](docs/branch-naming-policy.md), and [commit message policy](docs/commit-message-policy.md) before making changes.
+
+No language model, speech provider, voice infrastructure, data model, architecture, deployment, implementation, or release decision is established by these product documents.
+
+## Inherited repository template and maintenance baseline
+
+The following sections preserve the repository's inherited engineering, adoption, and governance guidance. They describe repository maintenance conventions and reusable baseline capabilities, not KidsLinguaForge product functionality.
 
 ## Why this exists
 
